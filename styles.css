@@ -1041,3 +1041,27 @@ h2 {
 
   .microteach-card { padding: 24px; }
 }
+
+.microteach-reflection {
+  max-width: 900px;
+  margin: 30px auto 0;
+  padding: 30px clamp(24px, 4vw, 42px);
+  border-left: 3px solid var(--green);
+  background: #f6f7f3;
+}
+
+.microteach-reflection h3 {
+  margin: 12px 0 16px;
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  font-weight: 500;
+}
+
+.microteach-reflection > p:not(.card-index) {
+  margin: 0 0 14px;
+  color: var(--ink-soft);
+  font-size: .9rem;
+  line-height: 1.8;
+}
+
+.microteach-reflection > p:last-child { margin-bottom: 0; }
