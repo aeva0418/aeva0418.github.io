@@ -916,3 +916,38 @@ h2 {
   .philosophy-card img { height: 235px; }
   .philosophy-card-copy { padding: 23px; }
 }
+
+
+.contact-page {
+  width: min(1200px, calc(100% - 96px));
+  min-height: 62vh;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 70px 0 90px;
+}
+
+.contact-page h1 { margin-bottom: 24px; }
+
+.contact-email {
+  color: var(--green);
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-weight: 600;
+  text-decoration-color: #8ea496;
+  text-underline-offset: 6px;
+}
+
+.contact-email:hover { color: var(--green-dark); }
+
+@media (max-width: 800px) {
+  .contact-page { width: calc(100% - 48px); }
+}
+
+@media (max-width: 540px) {
+  .contact-page {
+    min-height: 55vh;
+    padding: 58px 0 72px;
+  }
+}
